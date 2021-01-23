@@ -59,6 +59,7 @@ unload-chunk: true # Unload chunk when they're no players in the radius
 **Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
 - `natural-spawn` - this determines if the plugin should enable natural mob spawning <br />
-**Example:** If false the plugin will disable natural mob spawning, and vice versa
-**Default:** false
+**Example:** If false the plugin will disable natural mob spawning, and vice versa <br />
+**Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
+# MORE COMMING SOON!
