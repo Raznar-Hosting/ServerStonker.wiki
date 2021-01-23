@@ -1,4 +1,5 @@
 # Server Stonker - Minecraft Optimization plugin
+a Lightweight Minecraft 1.12 - 1.16.4x Server Plugin for a server optimization
 ### What is Server Stonker?
 Server stonker is a Minecraft Optimization plugin, <br />
 that makes your TPS (Tick Per Second) goes *stonk*.
