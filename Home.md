@@ -43,7 +43,7 @@ unload-chunk: true # Unload chunk when they're no players in the radius
 **Example:** If this is set to 3 minutes, then the plugin will save every world every 3 minutes. <br />
 **Default:** 1 (minute) <br />
 **Type:** [Integer](https://en.wikipedia.org/wiki/Integer) (NUMBERS)
-- `schedule-duration` - this determines how many seconds should the plugin despawn every entity in an unloaded chunk (or if the mob is near a player). <br />
+- `schedule-duration` - this determines how many seconds should the plugin despawn every entity in an unloaded chunk (or if the mob is not near a player). <br />
 **Example:** If this is set to 10, then the plugin will despawn every entity in an unloaded chunk every 10 seconds. <br />
 **Default:** 30 (seconds) <br />
 **Type:** [Integer](https://en.wikipedia.org/wiki/Integer) (NUMBERS)
