@@ -48,19 +48,24 @@ unload-chunk: true # Unload chunk when they're no players in the radius
 **Default:** 30 (seconds) <br />
 **Type:** [Integer](https://en.wikipedia.org/wiki/Integer) (NUMBERS)
 - `schedule-log` - this determines if the plugin should log a message to the console everytime the plugin clear entities in an unloaded chunk. <br />
-**Example:** If true, then it will log a message, if false then it will not log a message. <br />
+**Example:** true = log a message when the plugin clear entities in an unloaded chunk, and vice versa. <br />
 **Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
 - `mob-movement` - this determines whether or not the plugin should enable mob movement on entity spawn. <br />
-**Example:** If false, the plugin will enable mob movement, if false the plugin will disable mob movement when an entity spawn. <br />
+**Example:** false = enable mob movement, true = disable mob movement when an entity spawn. <br />
 **Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
 - `mob-interaction`- this determines if the plugin should enable mob interacting with it's environment. <br />
-**Example:** If false, the plugin will disable mob interacting with it's environment, and vice versa. <br />
+**Example:** false = disable mob interacting with it's environment, and vice versa. <br />
 **Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
 - `natural-spawn` - this determines if the plugin should enable natural mob spawning <br />
-**Example:** If false the plugin will disable natural mob spawning, and vice versa <br />
+**Example:** false = disable natural mob spawning, and vice versa <br />
 **Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
+- `chunk-spawn` - this determines if the plugin should enable mob spawning while a player generates a chunks <br />
+**Example:** false = disable mob spawning while a player generates a chunk, and vice versa <br />
+**Default:** false <br />
+**Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
+- ``
 # MORE COMMING SOON!
