@@ -56,4 +56,32 @@ unload-chunk: true # Unload chunk when they're no players in the radius
 **Example:** false = disable mob spawning while a player generates a chunk, and vice versa <br />
 **Default:** false <br />
 **Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
-- ``
+- `spawner-spawn` - this determines if the plugin should enable mob spawning if the mob is spawned by a spawner. <br />
+**Example:** false = disable mob spawning from spawners, true = enable mob spawning from spawners <br />
+**Default:** false <br />
+**Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
+- `worlds` - this is the list of world(s) that the plugin should enable entity clearing <br />
+**Example:** if you add the world - `someworldname`, the plugin will clear the entities from that world. <br />
+**Default:** `world` <br />
+**Type:** [String](https://en.wikipedia.org/wiki/String_(computer_science)#:~:text=A%20string%20datatype%20is%20a,idea%20of%20a%20formal%20string.&text=The%20syntax%20of%20most%20high,a%20literal%20or%20string%20literal.)
+- `whitelist-mob` - this is the list of entity names, or we call it [entity types](https://helpch.at/docs/1.12.2/org/bukkit/entity/EntityType.html) that the plugin won't kill/remove/clear. <br />
+**Example:** if you add `ARMOR_STAND`, the plugin will prevent despawning/killing armor stands. <br />
+**Default:** `VILLAGER` <br />
+**Type:** [EntityType](https://helpch.at/docs/1.12.2/org/bukkit/entity/EntityType.html)
+- `whitelist-tamed-mob` - this will prevent the specified tamed mob(s) from getting killed and will prevent it's movement from getting removed. <br />
+**Example:** if you add `WOLF`, the plugin will not kill the entity or remove the entity's movement <br />
+**Default:** `WOLF, HORSE` <br />
+**Type:** [EntityType](https://helpch.at/docs/1.12.2/org/bukkit/entity/EntityType.html)
+- `whitelist-mob-ai` - this will prevent the specified mob(s) from getting it's AI (or movement) removed. <br />
+**Example:** if you add `ZOMBIE`, the plugin will ignore zombies from getting it's AI or movement removed. <br />
+**Default:** `[]` <br />
+**Type:** [EntityType](https://helpch.at/docs/1.12.2/org/bukkit/entity/EntityType.html)
+- `whitelist-tamed-mob-ai` - this is the same with `whitelist-mob-ai` above ^ but with tamed mobs. <br />
+**Example:** if you add `WOLF`, the plugin will ignore wolfs from getting it's AI or movement removed. <br />
+**Default:** `WOLF, HORSE` <br />
+**Type:** [EntityType](https://helpch.at/docs/1.12.2/org/bukkit/entity/EntityType.html)
+- `unload-chunk` - this enable/disable the unloading chunk system. (see) <br />
+**Example:** false = disables the unloading chunk system, true = enables the unloading chunk system <br />
+**Default:** `true` <br />
+**Type:** [Boolean](https://en.wikipedia.org/wiki/Boolean_data_type) (`true` or `false`)
+### 🎉 You've made it to the end of the config! Yaay 🎉
